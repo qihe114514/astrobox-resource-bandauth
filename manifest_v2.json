@@ -25,7 +25,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "官网",
+      "url": "https://miband.qihe0507.top/bandauth",
+      "icon": "globe"
+    },
+    {
+      "title": "QQ群",
+      "url": "https://qm.qq.com/q/k4EGW2xUd4",
+      "icon": "wechat-logo"
+    }
+  ],
   "downloads": {
     "xmb11nfc": {
       "version": "1.0.0",
